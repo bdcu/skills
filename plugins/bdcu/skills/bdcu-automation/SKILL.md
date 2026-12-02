@@ -35,7 +35,7 @@ Ask for what is missing in one message, at most four questions, each with a sugg
 
 Call `bdcu_save_automation` with the `templateKey` (it is made OFF). Then write the email with [email-for-automation.md](references/email-for-automation.md): `bdcu_save_automation` with `automationId` and `email` (`subject`, `previewText`, `body` as Markdown). Use only the variables listed in `bdcu_get_automation` `variables`, for example `{{recipient.name|bạn}}` and `{{event.title}}`. The header and the footer of the email are kept; only the body is replaced. Read `issues`: fix every `error` and every `warn` you can in the same turn.
 
-If `editable` is false (a branch or more than one email), or the email is the system email (`source: "template"`), you cannot change its email: say so and send the person to the Portal (`adminUrl`).
+If `editable` is false (a branch or more than one email), you cannot change its email: say so and send the person to the Portal (`adminUrl`). When the email is the system email (`source: "template"`), you can write it the same way: the new version replaces the one the system sends for that trigger in this community, so tell the person it applies to every such email from now on, and that it is the same page as Email in the Portal.
 
 ## Step 4. Let the person read it, then turn it on
 
@@ -49,5 +49,5 @@ Say what will happen: "mỗi khi ..., hệ thống tự gửi ...". `bdcu_get_au
 
 - No invented facts, offers, dates or links in the email. A discount code works only if it exists in the system, so never write one, not even when the person says to make one up: say it must be created first (in the Portal) and ask for the real code and discount, or leave the offer out.
 - Never turn an automation on before the person read its email and agreed; never send `confirm: true` before they agreed.
-- Never build or change a trigger, a branch, a wait or the system emails from here; those are in the Portal.
+- Never build or change a trigger, a branch or a wait from here; those are in the Portal.
 - Never claim an automation is on before the call succeeded.
