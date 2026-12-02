@@ -1,10 +1,35 @@
 # BDCU
 
-BDCU is the home of a community on the web: its website, events, posts, courses, forms, email and members. This plugin lets your AI assistant work in your BDCU community: it connects the assistant to BDCU at https://mcp.bdcu.vn and adds skills that tell it how to plan and write content with you.
+BDCU is the home of a community on the web: its website, events, posts, courses, forms, email and members. This plugin lets your AI assistant work in your BDCU community. It connects the assistant to BDCU at https://mcp.bdcu.vn and adds skills that tell it how to plan and write content with you, step by step.
+
+## What you can do
+
+- Build a landing page, an event page or the home page of your community website.
+- Create, price and schedule events, with registration options and places.
+- Write and schedule posts and event recaps.
+- Design and price courses, coaching packages and digital products.
+- Build forms, surveys and sign-ups, with or without a charge.
+- Write and send campaign emails, and set up automations such as a welcome or a reminder.
+- Set up membership tiers, the community profile and its spaces.
+
+## Install
+
+```
+claude plugin marketplace add bdcu/skills
+claude plugin install bdcu@bdcu
+```
 
 ## How it works
 
-Sign in to BDCU the first time the assistant connects. The assistant reads your community's data and saves drafts. It asks you before anything goes public, is sent to members or changes money, and you can disconnect at any time in your BDCU account.
+Sign in to BDCU the first time the assistant connects, then choose the community to work in. The assistant reads that community's data and saves drafts. Your website changes for the public only when you press Publish in the website builder.
+
+It asks you before anything goes public, is sent to members, turns on an automation or touches money. It uses only real data from your community and does not invent prices, names or testimonials. What members and visitors read is written in Vietnamese.
+
+You can disconnect at any time in your BDCU account.
+
+## What stays in the BDCU Portal
+
+Members and roles, payment accounts, finance, your plan, your domain, file uploads and deleting content are done by you in the BDCU Portal. The assistant tells you where.
 
 ## Skills
 
@@ -20,4 +45,9 @@ Sign in to BDCU the first time the assistant connects. The assistant reads your 
 - bdcu-product-writing: Design, price and open for sale a BDCU course, coach package or digital product. Saves, reviews the structure, discusses price, opens the sale only after the person agrees.
 - bdcu-vietnamese-writing: Write Vietnamese content for a BDCU community: plain standard Vietnamese, short sentences, benefits first, fixed BDCU terms. Use for pages, posts, event text and button labels.
 
-Privacy policy: https://bdcu.vn/privacy
+## Links
+
+- Setup guide: https://docs.bdcu.vn/docs/ai-connect/setup
+- Support: hello@bdcu.vn or https://bdcu.vn/contact
+- Privacy policy: https://bdcu.vn/privacy
+- Terms of service: https://bdcu.vn/terms

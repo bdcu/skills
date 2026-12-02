@@ -1,4 +1,4 @@
-# BDCU skills and connector (version 0.1.2)
+# BDCU skills and connector (version 0.1.3)
 
 Skills and the connector that let an AI assistant work in a BDCU community: website, events, posts, courses, forms, email and members.
 
