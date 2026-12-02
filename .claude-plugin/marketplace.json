@@ -1,0 +1,16 @@
+{
+  "name": "bdcu",
+  "owner": {
+    "name": "BDCU"
+  },
+  "plugins": [
+    {
+      "name": "bdcu",
+      "source": "./plugins/bdcu",
+      "description": "Skills and the connector for BDCU, to build the website, posts and events of a community with your AI assistant.",
+      "version": "0.1.0",
+      "license": "Apache-2.0",
+      "homepage": "https://bdcu.vn"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "bdcu",
+  "displayName": "BDCU",
+  "description": "Skills and the connector for BDCU, to build the website, posts and events of a community with your AI assistant.",
+  "author": {
+    "name": "BDCU"
+  },
+  "homepage": "https://bdcu.vn",
+  "privacyPolicyUrl": "https://bdcu.vn/privacy",
+  "license": "Apache-2.0",
+  "keywords": [
+    "community",
+    "landing page",
+    "website"
+  ],
+  "version": "0.1.0"
+}

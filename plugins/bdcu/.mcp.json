@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bdcu": {
+      "type": "http",
+      "url": "https://mcp.bdcu.vn/mcp"
+    }
+  }
+}
