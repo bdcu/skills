@@ -1,6 +1,6 @@
 # BDCU
 
-BDCU is the home of a community on the web: its website, events, posts, courses, forms, email and members. This plugin lets your AI assistant work in your BDCU community: it connects the assistant to BDCU at https://mcp.bdcu.vn/mcp and adds skills that tell it how to plan and write content with you.
+BDCU is the home of a community on the web: its website, events, posts, courses, forms, email and members. This plugin lets your AI assistant work in your BDCU community: it connects the assistant to BDCU at https://mcp.bdcu.vn and adds skills that tell it how to plan and write content with you.
 
 ## How it works
 

@@ -1,4 +1,4 @@
-# BDCU skills and connector (version 0.1.0)
+# BDCU skills and connector (version 0.1.1)
 
 Skills and the connector that let an AI assistant work in a BDCU community: website, events, posts, courses, forms, email and members.
 
@@ -11,6 +11,6 @@ claude plugin install bdcu@bdcu
 
 ## Other agents
 
-Copy the folders of `skills/` to where your agent reads skills (`.agents/skills`, `.cursor/skills`, `.github/skills` or `~/.gemini/skills`), then add the connector at https://mcp.bdcu.vn/mcp. The skills follow the open standard at agentskills.io.
+Copy the folders of `skills/` to where your agent reads skills (`.agents/skills`, `.cursor/skills`, `.github/skills` or `~/.gemini/skills`), then add the connector at https://mcp.bdcu.vn. The skills follow the open standard at agentskills.io.
 
 Privacy policy: https://bdcu.vn/privacy. Licence: Apache-2.0.
