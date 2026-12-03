@@ -48,7 +48,7 @@ Not converted: svg (unless it carries `data-sb-icon`, see below), video, iframe,
 
 These are data attributes, not CSS. They reach what the website builder already has.
 
-**Motion** (how an element arrives on the page): `data-sb-motion="<preset>"` on an element. The presets:
+**Motion** (how an element arrives on the page): `data-sb-motion` on an element, with one preset name as its value. The presets:
 
 <!-- generated:motion-presets -->
 - `none`
@@ -73,7 +73,7 @@ These are data attributes, not CSS. They reach what the website builder already 
 - An invalid value drops the whole motion of that element and says why in `report.dropped`.
 - The preview in the chat is static: motion plays only on the real page. Tell the person this whenever you use motion.
 
-**Icons**: `data-sb-icon="<name>"` on an empty element, for example `<span data-sb-icon="star"></span>` (an empty `span`, `i`, `em`, `b` or `div`). An `svg` that carries the attribute also becomes the icon. An element that has text or children, or is another tag (`p`, `a`, `button`, `li`, `img`, `section`...), keeps its content and the icon is not applied; that is reported. The icon takes the colour and size of its text (set `color` and `font-size` on it). The names:
+**Icons**: `data-sb-icon` on an empty element, with an icon name as its value, for example `<span data-sb-icon="star"></span>` (an empty `span`, `i`, `em`, `b` or `div`). An `svg` that carries the attribute also becomes the icon. An element that has text or children, or is another tag (`p`, `a`, `button`, `li`, `img`, `section`...), keeps its content and the icon is not applied; that is reported. The icon takes the colour and size of its text (set `color` and `font-size` on it). The names:
 
 <!-- generated:icon-names -->
 `arrow-right`, `arrow-up-right`, `calendar`, `map-pin`, `clock`, `users`, `trophy`, `medal`, `heart`, `star`, `check`, `phone`, `mail`, `globe`, `facebook`, `instagram`, `youtube`, `menu`, `chevron-right`, `chevron-down`, `play`, `image`, `gift`, `ticket-percent`, `bike`, `footprints`, `mountain`, `waves`, `timer`, `flag`, `quote`, `chevron-left`, `chevron-up`, `arrow-left`, `arrow-down`, `arrow-up`, `plus`, `minus`, `x`, `info`, `shield-check`, `zap`, `sparkles`, `target`, `lightbulb`, `rocket`, `message-circle`, `send`, `share-2`, `download`, `upload`, `search`, `filter`, `bookmark`, `tag`, `award`, `crown`, `flame`, `leaf`, `sun`, `moon`, `camera`, `video`, `music`, `mic`, `headphones`, `coffee`, `utensils`, `shopping-bag`, `credit-card`, `wallet`, `building`, `handshake`, `graduation-cap`, `dumbbell`, `activity`, `heart-pulse`, `route`, `map`, `compass`, `navigation`, `user`, `user-plus`, `bell`, `link`, `external-link`, `twitter`, `linkedin`, `github`, `clipboard-list`, `file-text`, `newspaper`, `layers`, `grid`, `layout-grid`, `circle-check`, `badge-check`, `infinity`, `rotate-cw`, `lock`, `sliders`, `images`, `repeat`, `calendar-range`, `eye`, `user-round`
@@ -83,7 +83,7 @@ An icon cannot sit inside a line of text, a button label or a heading: it is dro
 
 ## Links
 
-- `href="https://..."`, `mailto:`, `tel:`, `#anchor`, `/path` (a page of the website, or `/e/<event>`).
+- A link starting with `https://`, `mailto:`, `tel:`, `#`, or a path starting with `/` (a page of the website, or `/e/` followed by the address of an event).
 - Button to join the community: `data-action="join"`; to log in: `data-action="login"`.
 
 ## CSS
@@ -117,8 +117,8 @@ Leave `landing` out for an ordinary page of the website: it should follow the we
 
 Attributes, not scripts: the page script of the website runs them, and the editor draws the same as the visitor sees.
 
-- `data-sb-show-from="2026-12-02T12:00:00+07:00"` and `data-sb-show-until="..."` on a `div` (or other box): shows it only between the two moments, a date and time with its offset. Use two boxes, one with `until` and one with `from` at the same moment, for a price that changes when a sale ends. The page is drawn right for the moment it is requested and keeps itself right while it stays open.
-- `data-sb-countdown="2026-12-02T12:00:00+07:00"` with `data-sb-countdown-unit="d|h|m|s"` on a text element (`b`, `span`, `p`): its text counts down to that moment, days as they are and hours, minutes and seconds with two digits. Put the four numbers in four elements. Write a start value in the text; it is replaced.
+- `data-sb-show-from="2026-12-02T12:00:00+07:00"` and `data-sb-show-until` (the same kind of value) on a `div` (or other box): shows it only between the two moments, a date and time with its offset. Use two boxes, one with `until` and one with `from` at the same moment, for a price that changes when a sale ends. The page is drawn right for the moment it is requested and keeps itself right while it stays open.
+- `data-sb-countdown="2026-12-02T12:00:00+07:00"` with `data-sb-countdown-unit` set to `d`, `h`, `m` or `s` on a text element (`b`, `span`, `p`): its text counts down to that moment, days as they are and hours, minutes and seconds with two digits. Put the four numbers in four elements. Write a start value in the text; it is replaced.
 - `data-sb-show-after-scroll="600"` on a `div`: the element (give it `position: fixed` in your CSS) slides in from below once the visitor has scrolled past that many pixels. Do not write your own `transform` for it.
 
 ## Words marked with a background, and questions that open
