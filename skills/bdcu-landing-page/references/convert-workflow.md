@@ -17,7 +17,7 @@ Never write "100%", "nguyên xi", "giống hệt" or "không mất gì" about a 
 |---|---|
 | HTML (pasted, a file, an export from Stitch or Claude Design) | Check it for pictures inside the HTML (`data:` images, inline SVG): the import stores them under the community's own files by itself. Import with `landing: true` and read the report. |
 | A zip or a folder of HTML, CSS and images | Combine into one HTML document: put CSS in `<style>`, keep images as links or embed them as `data:` (the import stores them). One page per import. |
-| A link to a deployed page | Get its HTML after scripts ran. If the skill has `scripts/flatten.mjs`: `node scripts/flatten.mjs <url> > page.html` (needs playwright and a Chromium on the person's machine). Otherwise ask the person to open the page, wait until it is drawn, and copy the `<html>` element from the browser's developer tools (Elements, Copy outerHTML) into a file. Do not paste the view-source of a page drawn by script (React, Next, Vue, Tailwind CDN): it is nearly empty. |
+| A link to a deployed page | Get its HTML after scripts ran: ask the person to open the page, wait until it is drawn, and copy the `<html>` element from the browser's developer tools (Elements, Copy outerHTML) into a file. Do not paste the view-source of a page drawn by script (React, Next, Vue, Tailwind CDN): it is nearly empty. |
 | A picture or screenshot (Canva, a mock-up) | There is no code to convert. Rebuild it as HTML from the picture: layout, colours, type, real text; ask for the text you cannot read. Say it is rebuilt, not converted. |
 | A theme with posts and events | Convert the static page. Lists of posts and events are not copied: use the ready-made blocks (`bdcu_list_blocks`, `dyn-events-grid`) so they show real data. |
 
