@@ -90,7 +90,7 @@ An icon cannot sit inside a line of text, a button label or a heading: it is dro
 
 - Any selector (class, tag, nested). The states `:hover`, `:focus-visible` and `:active` are kept. Do not use `::before` or `::after`.
 - Small screens: only `@media (max-width: 991px)` (tablet) and `@media (max-width: 479px)` (mobile). Write desktop first. Do not use min-width, @keyframes, @font-face or @import.
-- Use the website's tokens instead of fixed colours: `var(--sb-color-primary)`, `var(--sb-color-text)`, `var(--sb-font-heading)`, `var(--sb-radius-button)`... (the list is in tokens). Your own CSS variables (`--x`) are replaced by their value.
+- Use the website's tokens instead of fixed colours: read each one through CSS `var()` by the name in the `tokens` list of `bdcu_get_html_guide` (the colours, fonts and radius of the website). Properties you define yourself are replaced by their value.
 - Properties the builder does not have are dropped and listed in `report.dropped` of the result. Read the report: if something important was dropped, fix the HTML and import again.
 
 ## Images

@@ -59,7 +59,7 @@ Follow the playbook. Each section does one job: top of page (promise and main bu
 
 - If you have a frontend or design skill, use it for this step.
 - Follow the frame in `bdcu_get_html_guide`: paste `previewCss`, make each section a `<section>` holding a `<div data-sb-container>`, no header and no footer.
-- Use the theme tokens (`var(--sb-color-primary)` and the others) so the page fits the website. Use one spacing rhythm (for example 8, 16, 24, 48, 96px) and a clearly descending type scale.
+- Use the theme tokens listed by `bdcu_get_html_guide`, through CSS `var()`, so the page fits the website. Use one spacing rhythm (for example 8, 16, 24, 48, 96px) and a clearly descending type scale.
 - Images: `bdcu_list_images` first, `bdcu_search_stock_images` if there are none; the images must match the topic and have alt text.
 - Write the desktop CSS first, then add `@media (max-width: 991px)` and `(max-width: 479px)` for tablet and phone.
 - Design inside what the guide says converts, from the start. Do not tell the person about a limit unless it changes what they asked for; then say what you did instead.
