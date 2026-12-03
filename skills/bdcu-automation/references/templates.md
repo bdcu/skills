@@ -11,8 +11,15 @@ The library has one ready automation per trigger. Read `library` in `bdcu_list_a
 | "chào thành viên mới" | A trigger when a member joins |
 | "nhắn khi có người điền form" | A trigger when a form is submitted |
 | "báo khi sự kiện bị hủy" | A trigger when an event is cancelled |
+| "chào người vừa mua hoặc ghi danh sản phẩm" | "Mua hoặc ghi danh thành công" |
+| "báo khi giao dịch mua bị từ chối" | "Mua bị từ chối" |
+| "báo khi hoàn tiền sản phẩm" | "Hoàn tiền sản phẩm" |
+| "báo khi thu hồi quyền truy cập" | "Thu hồi quyền truy cập" |
+| "báo người đã mua có bản cập nhật" | "Sản phẩm có bản cập nhật" |
 
 Say in one line which template you chose and why, with its `timing`. If two fit, say both and ask. If none fits (a rule with conditions, a delay of several days, several emails in a row), say it cannot be built here and point to the Portal (`adminUrl`).
+
+Product triggers (the five above) are shared by every kind of product: a course, a coaching pack, a bundle and a digital product. Choosing "only courses" is a condition on the kind of product, which is set in the Portal; say so, never promise it here. The email can still use `{{product.name}}` and `{{product.kind}}`.
 
 ## What the template already decides
 

@@ -33,7 +33,7 @@ Process: design the page in HTML and CSS (use a frontend or design skill if you 
 | `a data-sb-button`, `button`, `a` with class btn or button | Button |
 | any other `a` | Link |
 | `img` (https src) | Image, keeping alt |
-| (page drawn by script: React, Next, Vue, Tailwind CDN) | The import reads HTML as written, so run `node scripts/flatten.mjs <url or file> > page.html` first (needs playwright): it keeps the DOM after the scripts ran and lets the browser decide which CSS rule reaches each element at desktop, tablet and phone widths, so the import reads plain declarations; it drops scripts and the app root wrapper. (`snapshot.mjs` is the older form: one folded `<style>`, no decisions made.) Import page.html |
+| (page drawn by script: React, Next, Vue, Tailwind CDN) | The import reads HTML as written, so get the page after the scripts ran. With `scripts/flatten.mjs` (only in the plain skills zip, needs playwright) run `node scripts/flatten.mjs <url or file> > page.html` first: it keeps the DOM after the scripts ran and lets the browser decide which CSS rule reaches each element at desktop, tablet and phone widths, so the import reads plain declarations; it drops scripts and the app root wrapper. (`snapshot.mjs` is the older form: one folded `<style>`, no decisions made.) Import page.html |
 | `img` or CSS `url()` with a `data:` picture, an inline `<svg>` | Taken out first and stored under the community's own files (`bdcu_import_html_page` does it), then an Image. Up to 24 files per page, 5 MB each. An SVG that uses `<use>` (a sprite) or `currentColor` is reported: as a file it no longer takes the text colour |
 | `ul`, `ol`, `li` | List, ListItem |
 | `hr`, `blockquote` | Divider, Blockquote |

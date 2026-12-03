@@ -1,6 +1,5 @@
 {
   "name": "bdcu",
-  "displayName": "BDCU",
   "description": "Run your BDCU community: website, events, posts, courses and email",
   "author": {
     "name": "BDCU",
@@ -9,10 +8,7 @@
   },
   "homepage": "https://bdcu.vn",
   "repository": "https://github.com/bdcu/skills",
-  "documentationUrl": "https://docs.bdcu.vn/docs/ai-connect/setup",
-  "supportUrl": "https://bdcu.vn/contact",
   "privacyPolicyUrl": "https://bdcu.vn/privacy",
-  "termsOfServiceUrl": "https://bdcu.vn/terms",
   "license": "Apache-2.0",
   "keywords": [
     "community",
@@ -24,5 +20,5 @@
     "email",
     "membership"
   ],
-  "version": "0.1.3"
+  "version": "0.1.4"
 }
