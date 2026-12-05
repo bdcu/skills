@@ -9,7 +9,7 @@ description: >-
 license: Apache-2.0
 metadata:
   author: bdcu
-  version: "0.1.0"
+  version: "0.1.9"
   short-description: "Build, price and publish a BDCU event: facts, description, registration options with prices, structure review. Goes public only after the person agrees. Use to create or change an event."
 ---
 

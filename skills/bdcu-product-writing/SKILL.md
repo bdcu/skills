@@ -10,7 +10,7 @@ description: >-
 license: Apache-2.0
 metadata:
   author: bdcu
-  version: "0.2.0"
+  version: "0.1.9"
   short-description: "Design, price and open for sale a BDCU course, coach package or digital product. Saves, reviews the structure, discusses price, opens the sale only after the person agrees."
 ---
 

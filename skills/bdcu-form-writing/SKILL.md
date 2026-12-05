@@ -9,7 +9,7 @@ description: >-
 license: Apache-2.0
 metadata:
   author: bdcu
-  version: "0.1.0"
+  version: "0.1.9"
   short-description: "Build and put online a BDCU form: design the questions, any charge, review the structure, publish only after the person agrees. Use for forms, surveys, sign-ups and event registration forms."
 ---
 

@@ -9,7 +9,7 @@ description: >-
 license: Apache-2.0
 metadata:
   author: bdcu
-  version: "0.1.0"
+  version: "0.1.9"
   short-description: "Set up a BDCU automation: pick a template, write the email, and turn it on only after the person agrees. Use for reminders, thank-yous and welcomes sent by the system."
 ---
 

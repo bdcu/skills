@@ -10,7 +10,7 @@ description: >-
 license: Apache-2.0
 metadata:
   author: bdcu
-  version: "0.1.0"
+  version: "0.1.9"
   short-description: "Write and send a BDCU campaign email: choose the audience, write it, send a test, and send only after the person agrees to the real number of recipients. Use for newsletters and announcements."
 ---
 

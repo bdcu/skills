@@ -7,7 +7,7 @@ description: >-
 license: Apache-2.0
 metadata:
   author: bdcu
-  version: "0.1.0"
+  version: "0.1.9"
   short-description: "General rules for any BDCU task that creates or edits community content: real data only, ask once, drafts only, end with a next step. Use together with the task skill."
 ---
 

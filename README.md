@@ -38,7 +38,7 @@ Members and roles, payment accounts, finance, your plan, your domain, file uploa
 ## Skills
 
 - bdcu-automation: Set up a BDCU automation: pick a template, write the email, and turn it on only after the person agrees. Use for reminders, thank-yous and welcomes sent by the system.
-- bdcu-club-setup: Create a BDCU community or set up its profile, links, look and spaces. Reads settings first and asks before changing the name, visibility or type. Use to set up or fix a community.
+- bdcu-club-setup: Create a BDCU community or set up its profile, links, look, spaces and post categories. Reads settings first and asks before changing the name, type or an address. Use to set up or fix a community.
 - bdcu-common-rules: General rules for any BDCU task that creates or edits community content: real data only, ask once, drafts only, end with a next step. Use together with the task skill.
 - bdcu-email-campaign: Write and send a BDCU campaign email: choose the audience, write it, send a test, and send only after the person agrees to the real number of recipients. Use for newsletters and announcements.
 - bdcu-event-writing: Build, price and publish a BDCU event: facts, description, registration options with prices, structure review. Goes public only after the person agrees. Use to create or change an event.

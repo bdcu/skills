@@ -8,7 +8,7 @@ description: >-
 license: Apache-2.0
 metadata:
   author: bdcu
-  version: "0.1.0"
+  version: "0.1.9"
   short-description: "Write Vietnamese content for a BDCU community: plain standard Vietnamese, short sentences, benefits first, fixed BDCU terms. Use for pages, posts, event text and button labels."
 ---
 

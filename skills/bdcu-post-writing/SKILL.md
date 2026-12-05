@@ -9,7 +9,7 @@ description: >-
 license: Apache-2.0
 metadata:
   author: bdcu
-  version: "0.1.0"
+  version: "0.1.9"
   short-description: "Write, edit, schedule and publish a BDCU post: recap, how-to or announcement. Real facts, category, stock pictures, structure review; publishes only after the person agrees."
 ---
 
@@ -19,7 +19,7 @@ Apply `bdcu-common-rules` and `bdcu-vietnamese-writing` to everything below. The
 
 ## Step 1. Prepare
 
-Call `bdcu_get_current_club` (if it fails with `CLUB_NOT_SELECTED`, ask which community and call `bdcu_select_club`), `bdcu_get_club_context`, `bdcu_get_playbook` with kind `post`, and `bdcu_list_posts`. `bdcu_list_posts` also returns the categories (a child has a larger depth than its parent), the posts spaces and the authors: choose only from these lists. Look at the existing posts so you do not repeat one.
+Call `bdcu_get_current_club` (if it fails with `CLUB_NOT_SELECTED`, ask which community and call `bdcu_select_club`), `bdcu_get_club_context`, `bdcu_get_playbook` with kind `post`, and `bdcu_list_posts`. `bdcu_list_posts` also returns the categories (a child has a larger depth than its parent; each has the `spaceId` of its posts space), the posts spaces and the authors: choose only from these lists. Look at the existing posts so you do not repeat one.
 
 ## Step 2. Brief
 
@@ -27,7 +27,7 @@ You need the topic, who reads it and what they get from it, the real facts (figu
 
 ## Step 3. Choose the parts
 
-- **Category:** the closest one from `bdcu_list_posts`; the main category goes first in `categoryIds`. If none fits, leave it empty, say so, and suggest the person creates one in the Portal. Never invent an id.
+- **Category:** the closest one from `bdcu_list_posts` whose `spaceId` is the space of the post; the main category goes first in `categoryIds`. If none fits, or the person names one that does not exist, leave it empty and say so; offer to make it in that space (`bdcu_save_space` with `categories`, see `bdcu-club-setup`) once the person agrees, or to pick an existing one. Never invent an id, and do not make a category on the side while writing the post.
 - **Space:** only when the person says who may read the post; its access decides that. Otherwise leave it out.
 - **Pictures:** `bdcu_search_stock_images` with an English query about the topic; the cover goes in `coverUrl`, pictures in the body go on their own line as `![Vietnamese alt](https://...)`. Pictures on lines that follow each other (2 to 12) become a gallery. A video link (YouTube or Vimeo) goes on its own line, only if the person gave it. These are Pexels stock photos: tell the person they are temporary and to replace them with their own in the Portal.
 

@@ -2,16 +2,16 @@
 name: bdcu-club-setup
 description: >-
   Make a new BDCU community when the person has none, then set up or fix its profile: name, short code, description, area, logo, cover,
-  contact, links, colour set and font, community type and how the community is listed; and manage its spaces (list, make,
-  change who opens one, archive). Reads the
-  settings first, asks for what is missing, saves with bdcu_save_club_settings and asks the person to agree
-  before changing the name, the short code, the visibility or the community type. Use when the user
-  sets up a new community, fills in its profile or links, or changes how it looks or is listed.
+  contact, links, colour set and font, community type; and manage its spaces (list, make, change who opens one, change the
+  address, archive) and the post categories of a posts space (make, rename, order, change the address). Reads the
+  settings first, asks for what is missing, saves with bdcu_save_club_settings or bdcu_save_space and asks the person to agree
+  before changing the name, the short code, the community type or an address. Use when the user
+  sets up a new community, fills in its profile or links, changes how it looks, or organises its spaces and post categories.
 license: Apache-2.0
 metadata:
   author: bdcu
-  version: "0.1.0"
-  short-description: "Create a BDCU community or set up its profile, links, look and spaces. Reads settings first and asks before changing the name, visibility or type. Use to set up or fix a community."
+  version: "0.1.9"
+  short-description: "Create a BDCU community or set up its profile, links, look, spaces and post categories. Reads settings first and asks before changing the name, type or an address. Use to set up or fix a community."
 ---
 
 # Setting up the community
@@ -46,11 +46,15 @@ Call `bdcu_save_club_settings` with only the fields to change. Read `issues` in 
 
 ## Step 4. Confirmation
 
-These need the person's agreement: a new name, a new short code, a change of visibility (`PUBLISHED` or `UNLISTED`), a new community type or fields. The API answers `CONFIRMATION_REQUIRED` with `lines` describing what will happen. Show those lines to the person in plain Vietnamese and wait for their answer in the chat. Only after they agree, call again with `confirm: true`. Never send `confirm: true` in the first call, even if the person already said "change it": the lines are what they confirm. Everything else (description, contact, links, pictures, colour set, font) is changed without asking, and the person can change it back.
+These need the person's agreement: a new name, a new short code, a new community type or fields. The API answers `CONFIRMATION_REQUIRED` with `lines` describing what will happen. Show those lines to the person in plain Vietnamese and wait for their answer in the chat. Only after they agree, call again with `confirm: true`. Never send `confirm: true` in the first call, even if the person already said "change it": the lines are what they confirm. Everything else (description, contact, links, pictures, colour set, font) is changed without asking, and the person can change it back.
 
 ## Spaces
 
-Every post, event, form and product belongs to a space. To see them, make one, change who opens it or archive it, follow [spaces.md](references/spaces.md) with `bdcu_list_spaces` and `bdcu_save_space`; the same confirmation rule applies.
+Every post, event, form and product belongs to a space. To see them, make one, change who opens it, change its address or archive it, and to make, rename, order or re-address the post categories of a posts space, follow [spaces.md](references/spaces.md) with `bdcu_list_spaces` and `bdcu_save_space`; the same confirmation rule applies.
+
+## Hiding the community from listings
+
+There is no setting that lists or unlists the community, here or in the Portal, so never promise one and never send a `visibility` field. If the person wants outsiders not to see content, that is decided per space by who opens it (`access`, see [spaces.md](references/spaces.md)): offer to set the spaces they name to members only, which asks for their agreement first.
 
 ## What stays in the Portal
 

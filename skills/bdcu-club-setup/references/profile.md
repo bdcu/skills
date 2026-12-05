@@ -26,6 +26,6 @@ The colours come from the colour set (`spacePreset`, one of `allowed.spacePreset
 
 The logo is an image of the community (`bdcu_list_images`), usually square. The cover may also come from `bdcu_search_stock_images` when the community has none. A file cannot be uploaded here; the person uploads one in the Portal.
 
-## Visibility and type
+## Type
 
-`PUBLISHED` lists the community; `UNLISTED` does not. The community type and fields change what the interface calls things; they do not turn features on or off. Change them only when the person asks, with their agreement.
+The community type and fields change what the interface calls things; they do not turn features on or off. Change them only when the person asks, with their agreement.
