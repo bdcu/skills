@@ -1,5 +1,7 @@
 # BDCU
 
+English | [Tiếng Việt](README.vi.md)
+
 BDCU is the home of a community on the web: its website, events, posts, courses, forms, email and members. This plugin lets your AI assistant work in your BDCU community. It connects the assistant to BDCU at https://mcp.bdcu.vn and adds skills that tell it how to plan and write content with you, step by step.
 
 ## What you can do
@@ -14,14 +16,60 @@ BDCU is the home of a community on the web: its website, events, posts, courses,
 
 ## Install
 
+For Claude Code. The plugin includes the connector.
+
 ```
 claude plugin marketplace add bdcu/skills
 claude plugin install bdcu@bdcu
 ```
 
+## Update
+
+Refresh the marketplace, then update the plugin. Restart Claude Code so the new skills and connector load.
+
+```
+claude plugin marketplace update bdcu
+claude plugin update bdcu@bdcu
+```
+
+## Check the version and remove
+
+Check the installed version:
+
+```
+claude plugin list
+```
+
+Remove the plugin:
+
+```
+claude plugin uninstall bdcu@bdcu
+```
+
 ## Other agents
 
 Copy the folders of `skills/` to where your agent reads skills (`.agents/skills`, `.cursor/skills`, `.github/skills` or `~/.gemini/skills`), then add the connector at https://mcp.bdcu.vn. The skills follow the open standard at agentskills.io.
+
+Commands to add the connector:
+
+Claude Code (without the plugin):
+
+```
+claude mcp add --transport http bdcu https://mcp.bdcu.vn --scope user
+```
+
+Codex (add, then sign in):
+
+```
+codex mcp add bdcu --url https://mcp.bdcu.vn
+codex mcp login bdcu
+```
+
+Gemini CLI:
+
+```
+gemini mcp add --transport http bdcu https://mcp.bdcu.vn
+```
 
 ## How it works
 
